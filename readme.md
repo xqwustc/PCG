@@ -245,14 +245,6 @@ python eval/eval_images_inspired.py \
 - `outputs/inspired/pivic_generated/`
 - `outputs/inspired/evaluation_reports/`
 
-### Shared Notes
-
-- **Likes extraction** output format: `[['romantic', 0.8], ['dark', 0.6], ...]`
-- **Dislikes extraction** output format: `['violence', 'horror', 'war']`
-- **Summary extraction** output format: `["Inception (2010)", "The Matrix (1999)"]`
-- **Poster IDs**: E-REDIAL usually `MOV_00123.jpg`, INSPIRED usually `tt0111161.jpg`
-- **Evaluation metrics**: CLIP Score (up), LPIPS (down), MS-SSIM (up), DIS (down), FID (down)
-
 ---
 
 ## 🔬 Technical Deep Dive
