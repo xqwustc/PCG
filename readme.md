@@ -2,18 +2,8 @@
 
 Implementation of "Personalized Visual Content Generation in Conversational Systems," published at `NeurIPS 2025` [[Paper](https://openreview.net/forum?id=6MUgQXkxIC)].
 
-
-## 🎯 Core Innovation
-
-PCG addresses two major challenges in existing conversational generation systems:
-1. **Lack of personalization depth** - Traditional systems fail to capture nuanced user inclinations from conversation history
-2. **Low fidelity in image synthesis** - Existing models struggle with high-quality, contextually-aware visual generation
-
 ## 📌 Framework Overview
-
-![Framework Overview](framework.png)
-
-The framework consists of three key stages:
+PCG framework consists of three key stages:
 1. **Inclination Analysis** - LLM-based analysis extracts user inclinations from conversations
 2. **LoRA Condition** - Multi-stage LoRA fusion for personalized prompts and historical visual context
 3. **Personalized Generation** - Combines text prompts, style preferences, and visual history for tailored outputs
